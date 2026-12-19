@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36586362/README.md)
+
 # An Explainable AI-Based Framework for Predictive Software Defect Detection and Code Quality Analysis
 
 ## 1. Project Overview
@@ -23,13 +23,11 @@ This repository presents an **Explainable Artificial Intelligence (XAI) defect p
 
 ## 3. System Workflow
 
-<p align="center">
-  <img src="Outputs/workflow_diagram.png" alt="Project Workflow Diagram" width="760">
-</p>
+<img width="2559" height="1607" alt="workflow_diagram" src="https://github.com/user-attachments/assets/5531be4b-4cc2-45d2-8287-0abc150386c6" />
 
-<p align="center">
-  <img src="Outputs/architecture_pipeline.png" alt="Six-Layer Explainable AI Pipeline" width="520">
-</p>
+
+<img width="1311" height="1056" alt="architecture_pipeline" src="https://github.com/user-attachments/assets/39480eaf-1059-439a-b2c1-bdde87a14028" />
+
 
 The framework executes across seven structured stages:
 
@@ -170,21 +168,17 @@ $$C_{\text{debt}} = (4.0 N_{\text{crit}} + 2.0 N_{\text{high}} + 1.0 N_{\text{me
 
 ### 8.6 Result Figures
 
-<p align="center">
-  <img src="Outputs/model_comparison.png" alt="Predictive Model Performance Comparison" width="660">
-</p>
+<img width="1393" height="853" alt="model_comparison" src="https://github.com/user-attachments/assets/f31d0200-7ce0-4fa6-b60f-83b81a31598f" />
 
-<p align="center">
-  <img src="Outputs/cross_dataset_and_xai.png" alt="Cross-Dataset Generalization and XAI Faithfulness" width="760">
-</p>
 
-<p align="center">
-  <img src="Outputs/shap_waterfall_module_a.png" alt="Local SHAP Waterfall Explanation for Module A" width="640">
-</p>
+<img width="2770" height="1090" alt="cross_dataset_and_xai" src="https://github.com/user-attachments/assets/4647863b-bc44-42e9-8267-12c5a96b429b" />
 
-<p align="center">
-  <img src="Outputs/user_study_results.png" alt="Controlled 24-Engineer User Study Results" width="660">
-</p>
+
+<img width="1363" height="853" alt="shap_waterfall_module_a" src="https://github.com/user-attachments/assets/4c96e539-587b-4332-a20e-df7006e311d1" />
+
+
+<img width="1385" height="740" alt="user_study_results" src="https://github.com/user-attachments/assets/f35109a9-5e56-4ef6-8ca5-74a116bd40a7" />
+
 
 ---
 
